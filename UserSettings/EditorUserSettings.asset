@@ -1,0 +1,55 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!162 &1
+EditorUserSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 4
+  m_ConfigSettings:
+    RecentlyUsedSceneGuid-0:
+      value: 550900500703595a0f5f5b2715275944454e1e79757d7466297d4c32b4b3613a
+      flags: 0
+    RecentlyUsedSceneGuid-1:
+      value: 5353555652045e095f585a23157a5d4447154e782e7a74637e2f1e6ab0e33569
+      flags: 0
+    RecentlyUsedSceneGuid-2:
+      value: 500200025d000c5a0c0858731374064414154c2e292e7e337a7c1f30e0b3606c
+      flags: 0
+    RecentlyUsedSceneGuid-3:
+      value: 01010c5e550751035c5b547545225a44474e197d2e7c70317e281e66b7e2666f
+      flags: 0
+    RecentlyUsedSceneGuid-4:
+      value: 54020d5351530b0d5b0d587b41760d444f4e40797b7e24687d2d4d37b3b5626e
+      flags: 0
+    RecentlyUsedSceneGuid-5:
+      value: 540155000406580f555c082147700944424e1d29747077602c711c31e6b9673d
+      flags: 0
+    RecentlyUsedSceneGuid-6:
+      value: 5b0205555d535b5f54585d7b4374594412161b7e297e7134797f4c35e3b56c3e
+      flags: 0
+    RecentlyUsedSceneGuid-7:
+      value: 5552065255015b580c595c2612760844474f482e7e2c7e6378711865b7b5663b
+      flags: 0
+    RecentlyUsedSceneGuid-8:
+      value: 5307035e06040d0b5c590a7a41700a444e4f1d7c2f2c72627e71496be4b5356c
+      flags: 0
+    RecentlyUsedSceneGuid-9:
+      value: 53545651000c5a095e5d587441200644444e1d2c7f2c27637b281b64b0e43568
+      flags: 0
+    vcSharedLogLevel:
+      value: 0d5e400f0650
+      flags: 0
+  m_VCAutomaticAdd: 1
+  m_VCDebugCom: 0
+  m_VCDebugCmd: 0
+  m_VCDebugOut: 0
+  m_SemanticMergeMode: 2
+  m_DesiredImportWorkerCount: 2
+  m_StandbyImportWorkerCount: 2
+  m_IdleImportWorkerShutdownDelay: 60000
+  m_VCShowFailedCheckout: 1
+  m_VCOverwriteFailedCheckoutAssets: 1
+  m_VCProjectOverlayIcons: 1
+  m_VCHierarchyOverlayIcons: 1
+  m_VCOtherOverlayIcons: 1
+  m_VCAllowAsyncUpdate: 1
+  m_ArtifactGarbageCollection: 1

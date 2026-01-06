@@ -1,0 +1,44 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Scenes/mainmenu.unity
+    guid: 83138f2d961937f4dac4e67d461fa58f
+  - enabled: 1
+    path: Assets/Scenes/house.unity
+    guid: 0eb7e93233461c9429ef3da36af72da0
+  - enabled: 1
+    path: Assets/Scenes/school.unity
+    guid: 73954fb66c491524998376b80d0d1566
+  - enabled: 1
+    path: Assets/Scenes/store.unity
+    guid: 70afa31482dc736449ec8810a8abd93e
+  - enabled: 1
+    path: Assets/Scenes/park.unity
+    guid: 6c24042ca70db574180d2d8358e6552c
+  - enabled: 1
+    path: Assets/Scenes/jail.unity
+    guid: 0678c1d017f8135488e6cd423848f5a4
+  - enabled: 1
+    path: Assets/Scenes/death.unity
+    guid: b088028815875ae419a7b46a3ac55b27
+  - enabled: 1
+    path: Assets/Scenes/death_obesity.unity
+    guid: 0ba07172266ae9b41b62b2233fc92ca1
+  - enabled: 1
+    path: Assets/Scenes/death_alcoholism.unity
+    guid: 334d85eaaf41c794bb4def8c75bcb344
+  - enabled: 1
+    path: Assets/Scenes/end_demo_computers.unity
+    guid: 3d4da4aa2bbc41548a08275738ec591c
+  - enabled: 1
+    path: Assets/Scenes/end_demo_intelligence.unity
+    guid: c9b9f2b671077bf4f8678bed2d51a011
+  - enabled: 1
+    path: Assets/Scenes/end_demo_jail.unity
+    guid: 1e6b26aaa0dcd58478035a9bc5a94307
+  m_configObjects: {}
